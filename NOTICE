@@ -1,0 +1,9 @@
+NOTICE
+
+This repository is not entirely original work.
+
+The LipNet model implementation in utils.py and modelutil.py is not original work, and its source and license are not established here. The notebooks build on it. No license is granted for that inherited code.
+
+Nothing in this repository grants a license to third-party material it
+contains or depends on. Where a third party's terms apply, those terms govern
+that material.
